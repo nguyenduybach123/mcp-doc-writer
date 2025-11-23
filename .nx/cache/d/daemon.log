@@ -36,3 +36,22 @@
 [NX Daemon Server] - 2025-11-16T02:51:42.367Z - Done responding to the client handleRequestFileData
 [NX Daemon Server] - 2025-11-16T02:51:42.367Z - Handled REQUEST_FILE_DATA. Handling time: 0. Response time: 0.
 [NX Daemon Server] - 2025-11-16T02:51:42.368Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2025-11-23T04:40:24.998Z - Started listening on: \\.\pipe\nx\C:\Users\NGUYEN~1\AppData\Local\Temp\d0e07a38d23e8d490b93\d.sock
+[NX Daemon Server] - 2025-11-23T04:40:25.054Z - [WATCHER]: Subscribed to changes within: c:\Users\Nguyen Duy Bach\Desktop\mcp-doc-writer (native)
+[NX Daemon Server] - 2025-11-23T04:40:25.055Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-23T04:40:25.056Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2025-11-23T04:40:25.056Z - Established a connection. Number of open connections: 3
+[NX Daemon Server] - 2025-11-23T04:40:25.058Z - Closed a connection. Number of open connections: 2
+[NX Daemon Server] - 2025-11-23T04:40:25.058Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-23T04:40:25.060Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2025-11-23T04:40:25.061Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2025-11-23T04:40:25.061Z - [REQUEST]: 
+[NX Daemon Server] - 2025-11-23T04:40:25.061Z - [REQUEST]: 
+[NX Daemon Server] - 2025-11-23T04:40:33.927Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2025-11-23T04:40:33.929Z - Time taken for 'total for creating and serializing project graph' 8867.4524ms
+[NX Daemon Server] - 2025-11-23T04:40:33.930Z - Done responding to the client project-graph
+[NX Daemon Server] - 2025-11-23T04:40:33.930Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 8868. Response time: 3.
+[NX Daemon Server] - 2025-11-23T04:40:33.935Z - [REQUEST]: Responding to the client. handleRequestFileData
+[NX Daemon Server] - 2025-11-23T04:40:33.935Z - Done responding to the client handleRequestFileData
+[NX Daemon Server] - 2025-11-23T04:40:33.935Z - Handled REQUEST_FILE_DATA. Handling time: 1. Response time: 0.
+[NX Daemon Server] - 2025-11-23T04:40:33.936Z - Closed a connection. Number of open connections: 0
