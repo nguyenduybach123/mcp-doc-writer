@@ -1,0 +1,13 @@
+{
+  "14752330418194331796": {
+    "test": {
+      "command": "jest",
+      "options": {
+        "cwd": "apps/backend"
+      },
+      "outputs": [
+        "{workspaceRoot}\\coverage\\apps\\backend"
+      ]
+    }
+  }
+}

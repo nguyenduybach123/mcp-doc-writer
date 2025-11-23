@@ -1,0 +1,38 @@
+[NX Daemon Server] - 2025-11-16T02:12:30.966Z - Started listening on: \\.\pipe\nx\C:\Users\NGUYEN~1\AppData\Local\Temp\d0e07a38d23e8d490b93\d.sock
+[NX Daemon Server] - 2025-11-16T02:12:30.973Z - [WATCHER]: Subscribed to changes within: c:\Users\Nguyen Duy Bach\Desktop\mcp-doc-writer (native)
+[NX Daemon Server] - 2025-11-16T02:12:30.979Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-16T02:12:30.983Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2025-11-16T02:12:31.010Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-16T02:12:31.010Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2025-11-16T02:12:31.011Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-16T02:12:31.014Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2025-11-16T02:12:31.014Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2025-11-16T02:12:31.015Z - [REQUEST]: 
+[NX Daemon Server] - 2025-11-16T02:12:31.015Z - [REQUEST]: 
+[NX Daemon Server] - 2025-11-16T02:12:32.890Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2025-11-16T02:12:32.891Z - Time taken for 'total for creating and serializing project graph' 1876.7737ms
+[NX Daemon Server] - 2025-11-16T02:12:32.892Z - Done responding to the client project-graph
+[NX Daemon Server] - 2025-11-16T02:12:32.892Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1877. Response time: 2.
+[NX Daemon Server] - 2025-11-16T02:12:32.894Z - [REQUEST]: Responding to the client. handleRequestFileData
+[NX Daemon Server] - 2025-11-16T02:12:32.894Z - Done responding to the client handleRequestFileData
+[NX Daemon Server] - 2025-11-16T02:12:32.894Z - Handled REQUEST_FILE_DATA. Handling time: 0. Response time: 0.
+[NX Daemon Server] - 2025-11-16T02:12:32.895Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2025-11-16T02:51:41.922Z - Started listening on: \\.\pipe\nx\C:\Users\NGUYEN~1\AppData\Local\Temp\d0e07a38d23e8d490b93\d.sock
+[NX Daemon Server] - 2025-11-16T02:51:41.931Z - [WATCHER]: Subscribed to changes within: c:\Users\Nguyen Duy Bach\Desktop\mcp-doc-writer (native)
+[NX Daemon Server] - 2025-11-16T02:51:41.935Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-16T02:51:41.937Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2025-11-16T02:51:41.955Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-16T02:51:41.956Z - Closed a connection. Number of open connections: 0
+[NX Daemon Server] - 2025-11-16T02:51:41.956Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2025-11-16T02:51:41.958Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2025-11-16T02:51:41.959Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2025-11-16T02:51:41.960Z - [REQUEST]: 
+[NX Daemon Server] - 2025-11-16T02:51:41.960Z - [REQUEST]: 
+[NX Daemon Server] - 2025-11-16T02:51:42.362Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2025-11-16T02:51:42.364Z - Time taken for 'total for creating and serializing project graph' 404.1777000000001ms
+[NX Daemon Server] - 2025-11-16T02:51:42.364Z - Done responding to the client project-graph
+[NX Daemon Server] - 2025-11-16T02:51:42.364Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 404. Response time: 2.
+[NX Daemon Server] - 2025-11-16T02:51:42.367Z - [REQUEST]: Responding to the client. handleRequestFileData
+[NX Daemon Server] - 2025-11-16T02:51:42.367Z - Done responding to the client handleRequestFileData
+[NX Daemon Server] - 2025-11-16T02:51:42.367Z - Handled REQUEST_FILE_DATA. Handling time: 0. Response time: 0.
+[NX Daemon Server] - 2025-11-16T02:51:42.368Z - Closed a connection. Number of open connections: 0

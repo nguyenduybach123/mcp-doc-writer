@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "notion-doc-writer": {
+      "command": "node",
+      "args": ["dist/apps/backend/main.js"],
+      "env": {
+        "MCP_SERVER_PORT": "3001"
+      }
+    }
+  }
+}

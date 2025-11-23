@@ -1,0 +1,568 @@
+{
+  "version": "6.0",
+  "nxVersion": "18.0.4",
+  "deps": {
+    "@nestjs/common": "^10.3.0",
+    "@nestjs/core": "^10.3.0",
+    "@nestjs/platform-express": "^10.3.0",
+    "@nestjs/config": "^3.1.1",
+    "@nestjs/passport": "^10.0.3",
+    "@nestjs/jwt": "^10.2.0",
+    "@notionhq/client": "^2.2.14",
+    "@prisma/client": "^5.8.0",
+    "@radix-ui/react-label": "^2.0.2",
+    "@radix-ui/react-slot": "^1.0.2",
+    "@tanstack/react-query": "^5.17.0",
+    "axios": "^1.6.5",
+    "bcrypt": "^5.1.1",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "express": "^4.18.2",
+    "next": "15.0.3",
+    "passport": "^0.7.0",
+    "passport-oauth2": "^1.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.49.3",
+    "tslib": "^2.6.2",
+    "zod": "^3.22.4",
+    "@hookform/resolvers": "^3.3.4",
+    "tailwindcss": "^3.4.1",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.0",
+    "lucide-react": "^0.303.0",
+    "class-variance-authority": "^0.7.0",
+    "@nx/devkit": "18.0.4",
+    "@nx/eslint": "18.0.4",
+    "@nx/eslint-plugin": "18.0.4",
+    "@nx/jest": "18.0.4",
+    "@nx/js": "18.0.4",
+    "@nx/nest": "18.0.4",
+    "@nx/next": "18.0.4",
+    "@nx/node": "18.0.4",
+    "@nx/react": "18.0.4",
+    "@nx/webpack": "18.0.4",
+    "@nx/workspace": "18.0.4",
+    "@swc-node/register": "~1.6.8",
+    "@swc/cli": "~0.1.63",
+    "@swc/core": "~1.3.107",
+    "@swc/helpers": "~0.5.3",
+    "@types/bcrypt": "^5.0.2",
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.10.6",
+    "@types/passport": "^1.0.16",
+    "@types/passport-oauth2": "^1.4.15",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "autoprefixer": "^10.4.17",
+    "eslint": "~8.56.0",
+    "eslint-config-next": "15.0.3",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-jsx-a11y": "^6.8.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "jest": "^29.7.0",
+    "jest-environment-node": "^29.7.0",
+    "nx": "18.0.4",
+    "postcss": "^8.4.33",
+    "prettier": "^3.1.1",
+    "prisma": "^5.8.0",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.3.3"
+  },
+  "pathMappings": {
+    "@mcp-doc-writer/types": [
+      "libs/types/src/index.ts"
+    ],
+    "@mcp-doc-writer/utils": [
+      "libs/utils/src/index.ts"
+    ],
+    "@mcp-doc-writer/interfaces": [
+      "libs/interfaces/src/index.ts"
+    ],
+    "@mcp-doc-writer/schemas": [
+      "libs/schemas/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/next/plugin",
+      "options": {
+        "startTargetName": "start",
+        "buildTargetName": "build",
+        "devTargetName": "dev",
+        "serveStaticTargetName": "serve-static"
+      }
+    },
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".env.example",
+        "hash": "15977886791996353358"
+      },
+      {
+        "file": ".eslintrc.json",
+        "hash": "9188201835120897554"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "7248283269715663569"
+      },
+      {
+        "file": "ARCHITECTURE.md",
+        "hash": "6803768108207592855"
+      },
+      {
+        "file": "FILE_STRUCTURE.md",
+        "hash": "14265598662970262894"
+      },
+      {
+        "file": "PROJECT_SUMMARY.md",
+        "hash": "2595104218262017535"
+      },
+      {
+        "file": "QUICKSTART.md",
+        "hash": "14554638333356058182"
+      },
+      {
+        "file": "README.md",
+        "hash": "17920149304361438858"
+      },
+      {
+        "file": "docker-compose.yml",
+        "hash": "6802848691904083401"
+      },
+      {
+        "file": "jest.config.js",
+        "hash": "10982105847442930652"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "12215480552531238730"
+      },
+      {
+        "file": "nx.json",
+        "hash": "15287404074407784490"
+      },
+      {
+        "file": "package.json",
+        "hash": "16175556225388177633"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "13518427833810978190"
+      },
+      {
+        "file": "prisma/schema.prisma",
+        "hash": "10791422259639591125"
+      },
+      {
+        "file": "scripts/setup.ps1",
+        "hash": "13526045684489970777"
+      },
+      {
+        "file": "scripts/setup.sh",
+        "hash": "137647370197364740"
+      },
+      {
+        "file": "tools/README.md",
+        "hash": "4666309794891586888"
+      },
+      {
+        "file": "tools/mcp-config.json",
+        "hash": "4821014618416922453"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "5859185473306982811"
+      }
+    ],
+    "projectFileMap": {
+      "backend": [
+        {
+          "file": "apps/backend/jest.config.ts",
+          "hash": "6663881521831072031"
+        },
+        {
+          "file": "apps/backend/project.json",
+          "hash": "7712375418170515382"
+        },
+        {
+          "file": "apps/backend/src/app.module.ts",
+          "hash": "2232267933499073549",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/config"
+          ]
+        },
+        {
+          "file": "apps/backend/src/auth/auth.controller.ts",
+          "hash": "10264162672660000607",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/auth/auth.module.ts",
+          "hash": "6512629172471446835",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/jwt",
+            "npm:@nestjs/passport",
+            "npm:@nestjs/config"
+          ]
+        },
+        {
+          "file": "apps/backend/src/auth/auth.service.ts",
+          "hash": "4917321157889630409",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/jwt",
+            "npm:@nestjs/config",
+            "npm:bcrypt"
+          ]
+        },
+        {
+          "file": "apps/backend/src/auth/dto/index.ts",
+          "hash": "11916405823869081346",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "apps/backend/src/auth/guards/jwt-auth.guard.ts",
+          "hash": "12907724048518590633",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/passport"
+          ]
+        },
+        {
+          "file": "apps/backend/src/auth/strategies/jwt.strategy.ts",
+          "hash": "15007826492245931325",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/passport",
+            "npm:passport-jwt",
+            "npm:@nestjs/config"
+          ]
+        },
+        {
+          "file": "apps/backend/src/auth/strategies/notion-oauth.strategy.ts",
+          "hash": "384141746288154875",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/passport",
+            "npm:passport-oauth2",
+            "npm:@nestjs/config"
+          ]
+        },
+        {
+          "file": "apps/backend/src/database/database.module.ts",
+          "hash": "4115421226724527610",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/database/prisma.service.ts",
+          "hash": "5969055304139338490",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@prisma/client"
+          ]
+        },
+        {
+          "file": "apps/backend/src/documents/documents.controller.ts",
+          "hash": "466917445060658157",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/documents/documents.module.ts",
+          "hash": "8263494323420874089",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/documents/documents.service.ts",
+          "hash": "9992257953881357989",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/main.ts",
+          "hash": "13332308901188161358",
+          "deps": [
+            "npm:@nestjs/core",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/mcp/mcp.controller.ts",
+          "hash": "16541112971082343545",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/mcp/mcp.module.ts",
+          "hash": "7400563695917977953",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/mcp/mcp.service.ts",
+          "hash": "14222771579995971414",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/notion/notion.controller.ts",
+          "hash": "15754650900814184752",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/notion/notion.module.ts",
+          "hash": "17562244463972317100",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/backend/src/notion/notion.service.ts",
+          "hash": "14324184657823426905",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@notionhq/client"
+          ]
+        },
+        {
+          "file": "apps/backend/tsconfig.app.json",
+          "hash": "12141368736998101370"
+        },
+        {
+          "file": "apps/backend/tsconfig.json",
+          "hash": "4130416038404157828"
+        },
+        {
+          "file": "apps/backend/tsconfig.spec.json",
+          "hash": "4364356828368927493"
+        },
+        {
+          "file": "apps/backend/webpack.config.js",
+          "hash": "5963316538992183300",
+          "deps": [
+            "npm:@nx/webpack"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "file": "libs/types/project.json",
+          "hash": "12243823893716559672"
+        },
+        {
+          "file": "libs/types/src/index.ts",
+          "hash": "11369272237000692833"
+        },
+        {
+          "file": "libs/types/src/lib/types.ts",
+          "hash": "3603239910085140396"
+        },
+        {
+          "file": "libs/types/tsconfig.json",
+          "hash": "1581763891220245391"
+        },
+        {
+          "file": "libs/types/tsconfig.lib.json",
+          "hash": "17512648156706774563"
+        }
+      ],
+      "frontend": [
+        {
+          "file": "apps/frontend/app/dashboard/page.tsx",
+          "hash": "3548421942023481971",
+          "deps": [
+            "npm:react",
+            "npm:next/navigation",
+            "npm:next/link"
+          ]
+        },
+        {
+          "file": "apps/frontend/app/global.css",
+          "hash": "11688697708236593395"
+        },
+        {
+          "file": "apps/frontend/app/layout.tsx",
+          "hash": "16841857600820087579"
+        },
+        {
+          "file": "apps/frontend/app/login/page.tsx",
+          "hash": "1156711830149969000",
+          "deps": [
+            "npm:react",
+            "npm:next/navigation",
+            "npm:next/link"
+          ]
+        },
+        {
+          "file": "apps/frontend/app/page.tsx",
+          "hash": "11024352638693608530",
+          "deps": [
+            "npm:next/link"
+          ]
+        },
+        {
+          "file": "apps/frontend/components/ui/button.tsx",
+          "hash": "14439908658968776020",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-slot",
+            "npm:class-variance-authority"
+          ]
+        },
+        {
+          "file": "apps/frontend/components/ui/card.tsx",
+          "hash": "8151018268999440198",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "apps/frontend/components/ui/input.tsx",
+          "hash": "15692671227352998337",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "apps/frontend/components/ui/label.tsx",
+          "hash": "15682416311290758729",
+          "deps": [
+            "npm:react",
+            "npm:@radix-ui/react-label",
+            "npm:class-variance-authority"
+          ]
+        },
+        {
+          "file": "apps/frontend/lib/utils.ts",
+          "hash": "5398320683006616709",
+          "deps": [
+            "npm:clsx",
+            "npm:tailwind-merge"
+          ]
+        },
+        {
+          "file": "apps/frontend/next-env.d.ts",
+          "hash": "650381615855576712"
+        },
+        {
+          "file": "apps/frontend/next.config.js",
+          "hash": "4409416752132349747"
+        },
+        {
+          "file": "apps/frontend/postcss.config.js",
+          "hash": "16750483254333733706"
+        },
+        {
+          "file": "apps/frontend/project.json",
+          "hash": "11337248261557762996"
+        },
+        {
+          "file": "apps/frontend/tailwind.config.backup.js",
+          "hash": "9680736888163038695",
+          "deps": [
+            "npm:@nx/react/tailwind",
+            "npm:path",
+            "npm:../../tailwind-workspace-preset.js"
+          ]
+        },
+        {
+          "file": "apps/frontend/tailwind.config.js",
+          "hash": "6312270239805526303"
+        },
+        {
+          "file": "apps/frontend/tsconfig.json",
+          "hash": "13479267327633297507"
+        }
+      ],
+      "schemas": [
+        {
+          "file": "libs/schemas/project.json",
+          "hash": "8689785435426050607"
+        },
+        {
+          "file": "libs/schemas/src/index.ts",
+          "hash": "5136215964298507286"
+        },
+        {
+          "file": "libs/schemas/src/lib/schemas.ts",
+          "hash": "1777038528635871379",
+          "deps": [
+            "npm:zod"
+          ]
+        },
+        {
+          "file": "libs/schemas/tsconfig.json",
+          "hash": "1581763891220245391"
+        },
+        {
+          "file": "libs/schemas/tsconfig.lib.json",
+          "hash": "17512648156706774563"
+        }
+      ],
+      "utils": [
+        {
+          "file": "libs/utils/project.json",
+          "hash": "3618480710013604517"
+        },
+        {
+          "file": "libs/utils/src/index.ts",
+          "hash": "14766422101016357683"
+        },
+        {
+          "file": "libs/utils/src/lib/utils.ts",
+          "hash": "12000596858775167303",
+          "deps": [
+            "npm:clsx",
+            "npm:tailwind-merge"
+          ]
+        },
+        {
+          "file": "libs/utils/tsconfig.json",
+          "hash": "1581763891220245391"
+        },
+        {
+          "file": "libs/utils/tsconfig.lib.json",
+          "hash": "17512648156706774563"
+        }
+      ]
+    }
+  }
+}

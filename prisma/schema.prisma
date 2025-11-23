@@ -1,0 +1,129 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  name      String?
+  password  String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  notionWorkspaces NotionWorkspace[]
+  templates        DocumentTemplate[]
+  generatedDocs    GeneratedDocument[]
+
+  @@map("users")
+}
+
+model NotionWorkspace {
+  id               String   @id @default(uuid())
+  userId           String
+  workspaceId      String
+  workspaceName    String?
+  workspaceIcon    String?
+  botId            String?
+  duplicatedTemplateId String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  notionTokens NotionToken[]
+
+  @@unique([userId, workspaceId])
+  @@map("notion_workspaces")
+}
+
+model NotionToken {
+  id          String   @id @default(uuid())
+  workspaceId String
+  accessToken String
+  tokenType   String   @default("bearer")
+  expiresAt   DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  workspace NotionWorkspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+
+  @@map("notion_tokens")
+}
+
+model DocumentTemplate {
+  id          String   @id @default(uuid())
+  userId      String
+  name        String
+  description String?
+  template    Json     // Template structure
+  notionDbId  String?  // Target Notion database ID
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  user          User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  generatedDocs GeneratedDocument[]
+
+  @@map("document_templates")
+}
+
+model GeneratedDocument {
+  id              String   @id @default(uuid())
+  userId          String
+  templateId      String
+  notionPageId    String?
+  notionPageUrl   String?
+  title           String
+  content         Json?
+  status          DocumentStatus @default(PENDING)
+  errorMessage    String?
+  generatedAt     DateTime?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  user     User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  template DocumentTemplate @relation(fields: [templateId], references: [id], onDelete: Cascade)
+  logs     MCPExecutionLog[]
+
+  @@map("generated_documents")
+}
+
+model MCPExecutionLog {
+  id          String   @id @default(uuid())
+  documentId  String?
+  action      String   // MCP action name
+  input       Json?    // Input parameters
+  output      Json?    // Output result
+  status      ExecutionStatus @default(PENDING)
+  errorMessage String?
+  duration    Int?     // Execution time in ms
+  createdAt   DateTime @default(now())
+
+  document GeneratedDocument? @relation(fields: [documentId], references: [id], onDelete: SetNull)
+
+  @@index([action])
+  @@index([status])
+  @@index([createdAt])
+  @@map("mcp_execution_logs")
+}
+
+enum DocumentStatus {
+  PENDING
+  GENERATING
+  COMPLETED
+  FAILED
+}
+
+enum ExecutionStatus {
+  PENDING
+  RUNNING
+  SUCCESS
+  FAILED
+}
